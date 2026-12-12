@@ -1,4 +1,4 @@
-ARG DOCKER_HELMFILE_VERSION=v1.1.9
+ARG DOCKER_HELMFILE_VERSION=v1.9.0@sha256:f9d04d0110e5cc85271a5ba83c37866b7f3321339fcff497b2e126c0a5cd4526
 
 FROM --platform=linux/amd64 ghcr.io/helmfile/helmfile-debian-stable-slim:${DOCKER_HELMFILE_VERSION}
 
