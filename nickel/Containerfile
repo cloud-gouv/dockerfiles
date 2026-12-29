@@ -1,4 +1,4 @@
-FROM docker.io/rust:1.100.1-trixie@sha256:df62ac7989cb1de3fe91497ed50fdb5148534baafcb75bdabef0a5f7b965f7a2 AS nickel
+FROM docker.io/rust:1.101.0-trixie@sha256:a5d76ab59567419a8985e44499adc7609f2d6229a004d02b300d9d9947d76fc2 AS nickel
 
 RUN cargo install --git https://github.com/nickel-lang/nickel --rev e6515c4073262785b868c23a415a1544cf8dc555 --target-dir /usr/local nickel-lang-cli
 
