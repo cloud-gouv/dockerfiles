@@ -1,4 +1,4 @@
-FROM docker.io/rust:1.99-slim-trixie@sha256:b8e062b1c3a80183df83d9ba187cadd2b5ab84bc78d453dbfeb2fccd5f982247 AS ys-builder
+FROM docker.io/rust:1.101-slim-trixie@sha256:80ef3a39857119e38e07dec5b547e64e0834a0454a94786fd3b4addf82d18f97 AS ys-builder
 
 RUN cargo install --git https://github.com/yaml-schema/yaml-schema/ --rev 1c9403a7e4eaf2e5de2ea39594279ce73df258fc # v0.9.3
 
